@@ -1,0 +1,520 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6ff;
+    color: #20233a;
+    overflow-x: hidden;
+}
+
+
+
+.header {
+    width: 100%;
+    padding: 22px 8%;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 10px 35px rgba(40, 45, 100, 0.08);
+    position: relative;
+    z-index: 10;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    width: 130px;
+    height: 35px;
+    border-radius: 10px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav a {
+    color: #252844;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #6c63ff;
+    transform: translateY(-3px);
+}
+
+
+
+
+.hero {
+    min-height: 680px;
+    padding: 100px 8%;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 10% 20%, #dfe3ff 0%, transparent 30%),
+        radial-gradient(circle at 90% 80%, #e6ddff 0%, transparent 30%),
+        #f9faff;
+}
+
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 70px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-text {
+    width: 23%;
+    padding: 10px;
+}
+
+
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.05;
+    margin-bottom: 25px;
+    background: linear-gradient(90deg, #272b4a, #6c63ff);
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 50px;
+}
+
+.hero-button {
+    margin-top: 30px;
+    padding: 16px 32px;
+    background: linear-gradient(135deg, #6c63ff, #8b7dff);
+    color: white;
+    text-decoration: none;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(108, 99, 255, 0.3);
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(108, 99, 255, 0.4);
+}
+
+.hero-image {
+    width: 45%;
+    height: 450px;
+    border-radius: 35px;
+    background: linear-gradient(135deg, #dfe3ff, #ffffff);
+    box-shadow: 0 25px 60px rgba(55, 60, 120, 0.15);
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.hero-image:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 35px 70px rgba(55, 60, 120, 0.22);
+}
+
+
+
+.section-title {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.section-title p {
+    color: #6c63ff;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.section-title h2 {
+    font-size: 45px;
+}
+
+
+
+.family {
+    padding: 110px 8%;
+    background: white;
+}
+
+.family-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.family-card {
+    width: 32%;
+    background: #f7f8ff;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(40, 45, 100, 0.07);
+    transition: 0.4s;
+}
+
+.family-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 55px rgba(40, 45, 100, 0.14);
+}
+
+.family-image {
+    width: 100%;
+    height: 240px;
+    background: linear-gradient(135deg, #dfe3ff, #eeeaff);
+    overflow: hidden;
+}
+
+.family-content {
+    padding: 28px;
+}
+
+.family-content h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.family-card:hover h3 {
+    color: #6c63ff;
+}
+
+.family-content p {
+    line-height: 1.7;
+    color: #656982;
+}
+
+
+
+.about {
+    padding: 110px 8%;
+    background:
+        radial-gradient(circle at 80% 20%, #e5e0ff, transparent 30%),
+        #eef1ff;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 75px;
+}
+ .about-image {
+    width: 45%;
+    height: 470px;
+    background: white;
+    border-radius: 35px;
+    overflow: hidden;
+    box-shadow: 0 25px 60px rgba(55, 60, 120, 0.12);
+    transition: 0.4s;
+}
+
+.about-image:hover {
+    transform: scale(1.025);
+    box-shadow: 0 35px 75px rgba(55, 60, 120, 0.18);
+}
+
+.about-text {
+    width: 55%;
+}
+
+.about-text h2 {
+    font-size: 48px;
+    margin-bottom: 25px;
+}
+
+.about-text > p {
+    line-height: 1.8;
+    color: #5d627b;
+    margin-bottom: 15px;
+}
+
+.about-info {
+    display: flex;
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.info-item {
+    flex: 1;
+    padding: 23px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(50, 55, 120, 0.08);
+    transition: 0.3s;
+}
+
+.info-item:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 20px 40px rgba(50, 55, 120, 0.13);
+}
+
+.info-item h3 {
+    font-size: 32px;
+    color: #6c63ff;
+    margin-bottom: 7px;
+}
+
+
+
+.achievements {
+    padding: 110px 8%;
+    background: white;
+}
+
+.achievements-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.achievement-card {
+    width: 45%;
+    background: #f8f9ff;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(40, 45, 100, 0.07);
+    transition: 0.4s;
+}
+
+.achievement-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 28px 60px rgba(40, 45, 100, 0.15);
+}
+
+.achievement-image {
+    width: 100%;
+    height: 270px;
+    background: linear-gradient(135deg, #dfe3ff, #eeeaff);
+    overflow: hidden;
+}
+
+.achievement-content {
+    padding: 28px;
+}
+
+.achievement-content h3 {
+    font-size: 25px;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.achievement-card:hover h3 {
+    color: #6c63ff;
+}
+
+.achievement-content p {
+    line-height: 1.7;
+    color: #656982;
+}
+
+
+
+.footer {
+    padding: 65px 8%;
+    background:
+        radial-gradient(circle at 20% 20%, #383d68, transparent 30%),
+        #20233a;
+    color: white;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.footer-logo {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.footer-text {
+    color: #c7c9dc;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #9188ff;
+    transform: translateY(-3px);
+}
+
+
+
+
+.hero-image img,
+.family-image img,
+.about-image img,
+.achievement-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.hero-image:hover img,
+.family-card:hover img,
+.about-image:hover img,
+.achievement-card:hover img {
+    transform: scale(1.06);
+}
+
+
+
+.family-card,
+.achievement-card,
+.info-item,
+.hero-image,
+.about-image,
+.hero-button,
+.nav a,
+.footer-links a {
+    will-change: transform;
+}
+
+
+
+.skill {
+        margin-bottom: 35px;
+        position: relative;
+			overflow-x:hidden;
+			
+    }
+    .skill > p {
+        font-size: 18px;
+        font-weight: 700;
+        color: #1a1716;
+        margin: 0;
+    }
+    .skill:before{
+        width: 100%;
+        height: 5px;
+        content: "";
+        display: block;
+        position: absolute;
+        background: #959595;
+        bottom: 0;
+    }
+    .skill-bar {
+        width: 100%;
+        height: 5px;
+        background:rgb(206, 38, 206);
+        display: block;
+        position: relative;
+    }
+
+    /* SKILL 1 */
+    .skill1{
+        width: 95%;
+			
+    }
+    .skill-bar span{
+        position: absolute;
+        border-top: 5px solid #f4392f;
+        top: -30px;
+        padding: 0;
+        font-size: 18px;
+        padding: 3px 0;
+        font-weight: 500;
+    }
+    .skill-bar {
+        position: relative;
+			
+    }
+
+    .skill1 .skill-count1 {
+        right: 0;
+    }
+    /* SKILL 2 */
+    .skill2{
+        width: 85%;
+    }
+
+    .skill2 .skill-count2 {
+        right: 0;
+    }
+    /* SKILL 3 */
+    .skill3{
+        width: 75%;
+    }
+    .skill3 .skill-count3 {
+        right: 0;
+    }
+
+    /* SKILL 4 */
+    .skill4{
+        width: 65%
+    }
+
+    .skill4 .skill-count4 {
+        right: 0;
+    }
+
+    /* SKILL 5 */
+    .skill5{
+        width: 80%;
+    }
+
+    .skill5 .skill-count5 {
+        right: 0;
+    }
+
+    /* SKILL 6 */
+    .skill6{
+        width: 90%
+    }
+
+    .skill6 .skill-count6 {
+        right: 0;
+    }
+/* GITHUB SOURCE STYLE  */
+.github-source{
+	float:right;
+	display:block;
+	color:#fff;
+	margin:0 20px;
+	position: relative;
+	z-index:999999;
+	top:0;
+}
+.github-source i{
+	font-size:50px;
+	color:#000
+}
